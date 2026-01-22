@@ -86,3 +86,34 @@ npx hardhat test
 ```
 
 # Output
+
+After running the demo script this is the output
+```
+Relayer started...
+Listening on source: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Relaying to destination: 0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512
+
+[NEW MESSAGE] Nonce: 1
+Message content: Hello from source chain!
+Relaying to destination chain
+Transaction sent: 0xa07739fbc86fd09c0d8fe49ca3f4cb8fe83318e701e6d3638c74edec663e345c
+Message relayed successfully
+
+[NEW MESSAGE] Nonce: 2
+Message content: Hello from source chain!
+Relaying to destination chain
+Transaction sent: 0xa7210101f27e7d44d6ea4bb5fd3d670f919518676b5319137e243409e5c31d75
+Message relayed successfully
+```
+
+After running the test this is the output
+```
+Cross-Chain Messaging
+    ✔ should dispatch message with correct nonce
+    ✔ should handle message on destination
+    ✔ should prevent replay attacks
+    ✔ should increment nonce for multiple messages
+
+
+  4 passing (830ms)
+```
