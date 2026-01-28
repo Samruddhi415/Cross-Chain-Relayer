@@ -21,7 +21,7 @@ Two local RPC nodes (or two terminal windows running Hardhat nodes)
 ### 2. Installation ###
 
 ```Bash
-git clone [<your-repo-url>](https://github.com/Samruddhi415/Cross-Chain-Relayer.git)
+git clone (https://github.com/Samruddhi415/Cross-Chain-Relayer.git)
 cd cross-chain-relayer
 npm install
 ```
